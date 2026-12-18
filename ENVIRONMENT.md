@@ -120,7 +120,8 @@ sudo chmod 600 /opt/https-echo/key.pem
 
 ## 9. 运行时约定
 
-- 显示：控制台统一 `export DISPLAY=:98`，Xvfb 必须先在 `:98` 起来；
+- 显示：控制台统一 `export DISPLAY=:98`；`Xvfb :98 -screen 0 1600x900x24` 由控制台在首次执行
+  ROS 命令时自动拉起（`pgrep -f "[X]vfb :98"` 判重），不需要手工启动；
 - Gazebo：`OGRE_RTT_MODE=Copy`、`LIBGL_ALWAYS_SOFTWARE=1`（无 GPU 的虚拟机必须软渲染）；
 - 资源路径：`GAZEBO_RESOURCE_PATH` / `GAZEBO_MODEL_PATH` 指向 `~/ros2_ws/install/wpr_simulation2`；
 - 端口：控制台只监听 443（TLS），前端不另开端口；
