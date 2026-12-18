@@ -50,10 +50,16 @@ Gazebo 场景 ──/scan──► map_diff_detector ◄──/map── Nav2 ma
 
 ```bash
 sudo apt update
+# 业务包本身要的
 sudo apt install -y ros-humble-slam-toolbox ros-humble-nav2-bringup \
                     ros-humble-nav2-map-server ros-humble-cv-bridge \
                     python3-opencv python3-numpy python3-yaml
+# 网页控制台额外要的
+sudo apt install -y ros-humble-desktop ros-humble-gazebo-ros-pkgs ros-humble-rviz2 \
+                    tmux xvfb xdotool imagemagick openssl
 ```
+
+版本对应关系、宿主侧 netsh 转发、证书生成、自检命令见仓库根目录 `ENVIRONMENT.md`。
 
 ## 第 2 步：放文件 + 补权限
 

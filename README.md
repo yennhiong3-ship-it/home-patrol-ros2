@@ -18,6 +18,12 @@ scripts/                          patrol.sh / patrol_headless.sh
 docs/                             设计文档、已知限制、常见问题
 ```
 
+## 环境要求
+
+完整清单见 [ENVIRONMENT.md](ENVIRONMENT.md)：宿主 Windows + VMware + netsh portproxy，
+虚拟机 Ubuntu 22.04 + ROS 2 Humble + Gazebo 11，控制台额外依赖 tmux、Xvfb、xdotool、
+ImageMagick、openssl，Python 依赖 numpy/opencv/yaml/cv_bridge 全部走 apt。
+
 ## 部署
 
 ```bash
